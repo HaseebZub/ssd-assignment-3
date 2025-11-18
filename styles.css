@@ -1,0 +1,93 @@
+/* ShadowPulse CSS — slight glitches & imperfect spacing intentional */
+
+body {
+  background: #0a0a0a;
+  color: #e5e5e5;
+  font-family: "Courier New", monospace;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  text-align: center;
+  padding: 50px 20px;
+  border-bottom: 1px dashed #444;
+}
+
+.glitch-header h1 {
+  font-size: 3rem;
+  letter-spacing: 2px;
+  text-shadow: 2px 0 red;
+  animation: flicker 2.5s infinite;
+}
+
+.tag {
+  margin-top: -10px;
+  font-size: 1.1rem;
+  opacity: 0.8;
+}
+
+.motive, .artifacts, .timeline, .defense {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  border-left: 4px solid #e00000;
+  padding-left: 10px;
+  margin-bottom: 20px;
+}
+
+.artifact-card {
+  background: #111;
+  padding: 15px;
+  margin-bottom: 25px;
+  border-left: 3px solid #940000;
+}
+
+.banner {
+  background: #e00000;
+  padding: 6px 12px;
+  display: inline-block;
+  color: #fff;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+pre {
+  background: #000;
+  padding: 10px;
+  color: #c0c0c0;
+  overflow-x: auto;
+  border: 1px solid #333;
+}
+
+.timeline ul li {
+  margin-bottom: 12px;
+}
+ooter {
+  text-align: center;
+  padding: 20px;
+  opacity: .6;
+  font-size: .8rem;
+}
+
+.glitch-small {
+  animation: smallglitch 3.5s infinite;
+}
+
+@keyframes flicker {
+  0%, 18%, 22%, 25%, 53%, 57%, 100% {
+    opacity: 1;
+  }
+  20%, 24%, 55% {
+    opacity: .3;
+  }
+}
+
+@keyframes smallglitch {
+  0% { opacity: .7; }
+  50% { opacity: .3; }
+  100% { opacity: .7; }
+}
